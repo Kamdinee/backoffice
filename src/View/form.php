@@ -25,6 +25,8 @@
                 <div class="input-wrapper">
                     <input type="password" name="password" placeholder="password" required class="glass-input shadow-input">
                 </div>
+                
+                <button type="submit" class="glass-submit-btn">Save your character</button>
             </div>
 
             <!-- COLONNE DROITE : AVATAR -->
