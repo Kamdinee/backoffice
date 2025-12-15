@@ -10,10 +10,6 @@
 <body>
 
     <div class="main-layout-container">
-        
-        <header class="app-header">
-            <span>BackOffice PC</span>
-        </header>
 
         <form action="index.php?page=create_process" method="POST" id="profileForm" class="create-form-grid">
             
