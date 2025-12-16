@@ -144,6 +144,31 @@ body {
     box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3);
 }
 
+/* Bouton Login Admin (Home) - Rouge subtil, Glass */
+.admin-link-btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    background: rgba(220, 38, 38, 0.15);
+    /* Rouge subtil */
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    color: rgba(255, 200, 200, 0.9);
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    text-transform: lowercase;
+    letter-spacing: 1px;
+}
+
+.admin-link-btn:hover {
+    background: rgba(220, 38, 38, 0.25);
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.2);
+    /* Pas de gros mouvement, "sans hover genre" */
+    transform: translateY(-1px);
+    color: white;
+}
+
 .glass-submit-btn {
     margin-top: 30px;
     background: rgba(255, 255, 255, 0.1);

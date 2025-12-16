@@ -9,14 +9,19 @@
 </head>
 <body>
 
-    <div class="glass-container login-container">
-        <!-- Lien vers adminform.php fictif ou traitement futur -->
-        <form action="#" method="POST" class="login-form">
-            <input type="text" name="username" placeholder="username" class="glass-input big-input">
-            <input type="password" name="password" placeholder="password" class="glass-input big-input">
+    <div class="glass-container login-container" style="padding: 60px; text-align: center;">
+        <!-- Titre optionnel pour cohérence -->
+        <h2 style="color: white; margin-bottom: 30px; font-weight: 300; letter-spacing: 2px;">Admin Access</h2>
+
+        <form action="#" method="POST" class="login-form" style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
+            <div class="input-wrapper">
+                <input type="text" name="username" placeholder="username" required class="glass-input shadow-input" autocomplete="off">
+            </div>
+            <div class="input-wrapper">
+                <input type="password" name="password" placeholder="password" required class="glass-input shadow-input">
+            </div>
             
-            <!-- Bouton submit caché ou implicite via "Entrée", ou bouton discret si voulu -->
-            <button type="submit" style="display:none;">Login</button>
+            <button type="submit" class="glass-submit-btn" style="margin-top: 20px;">Valider</button>
         </form>
     </div>
 

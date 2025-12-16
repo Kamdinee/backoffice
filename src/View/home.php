@@ -16,7 +16,7 @@
     </div>
 
     <div class="bottom-right-link">
-        <a href="index.php?page=admin_login" class="small-link-btn">login admin</a>
+        <a href="index.php?page=admin_login" class="admin-link-btn">ADMIN</a>
     </div>
 
 </body>
