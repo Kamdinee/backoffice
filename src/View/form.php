@@ -19,7 +19,9 @@
                     <input type="text" name="username" placeholder="username" required class="glass-input shadow-input" autocomplete="off">
                 </div>
                 <div class="input-wrapper">
-                    <input type="password" name="password" placeholder="password" required class="glass-input shadow-input">
+                    <input type="password" name="password" placeholder="password" required class="glass-input shadow-input"
+                           pattern="(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}" 
+                           title="8 caractères min, 1 majuscule, 1 chiffre, 1 spécial">
                 </div>
                 
                 <button type="submit" class="glass-submit-btn">Save your character</button>

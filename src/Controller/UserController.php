@@ -55,6 +55,13 @@ class UserController {
             // Validation basique
             if (!empty($username) && !empty($password) && !empty($idAvatar) && !empty($idWorld)) {
                 
+                // Validation du mot de passe (8 chars, 1 maj, 1 chiffre, 1 spécial)
+                if (!preg_match('/^(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/', $password)) {
+                    $error = "Le mot de passe doit contenir au moins 8 caractères, une majuscule, un chiffre et un caractère spécial.";
+                    $this->createAvatarForm(); // Recharge avec erreur
+                    return; // Arrêt du script
+                }
+
                 // Hachage du mot de passe pour la sécurité (conformément aux contraintes)
                 $hashed_password = password_hash($password, PASSWORD_ARGON2ID);
 
