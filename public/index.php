@@ -28,8 +28,18 @@ switch ($page) {
         break;
         
     case 'admin_login':
-        // Page de connexion admin
+        // Page de connexion admin (Formulaire)
         $controller->adminLogin();
+        break;
+
+    case 'admin_auth':
+        // Traitement du formulaire de connexion
+        $controller->processAdminLogin();
+        break;
+
+    case 'admin_dashboard':
+        // Page de succès après connexion
+        $controller->adminDashboard();
         break;
 
     case 'success':

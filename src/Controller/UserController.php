@@ -29,8 +29,35 @@ class UserController {
 
     // Affichage de la page de Connexion Admin
     public function adminLogin() {
-        // Possibilité d'ajouter ici une logique de vérification de session existante
         require_once '../src/View/admin_login.php';
+    }
+
+    // Traitement de la connexion Admin
+    public function processAdminLogin() {
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            $username = $_POST['username'] ?? '';
+            $password = $_POST['password'] ?? '';
+
+            // Recherche de l'utilisateur
+            $user = $this->userModel->findByUsername($username);
+
+            // Vérification simple (Hash) ET Rôle Admin
+            if ($user && password_verify($password, $user['password']) && $user['userRole'] === 'ADMIN') {
+                // Succès : Redirection vers le dashboard
+                // Dans un vrai projet, on stockerait ici $_SESSION['admin'] = true;
+                header('Location: index.php?page=admin_dashboard');
+                exit();
+            } else {
+                // Erreur
+                $error = "Compte introuvable ou mot de passe incorrect.";
+                require_once '../src/View/admin_login.php';
+            }
+        }
+    }
+
+    // Page Dashboard (Vide/Bienvenue)
+    public function adminDashboard() {
+        require_once '../src/View/admin_dashboard.php';
     }
 
     // Affichage du formulaire de création d'avatar (anciennement index)

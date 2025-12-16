@@ -13,8 +13,13 @@
         <!-- Titre optionnel pour cohérence -->
         <h2 style="color: white; margin-bottom: 30px; font-weight: 300; letter-spacing: 2px;">Admin Access</h2>
 
+        <?php if (!empty($error)): ?>
+            <div class="error-msg-overlay" style="position: relative; bottom: auto; left: auto; transform: none; margin-bottom: 20px;">
+                <?php echo htmlspecialchars($error); ?>
+            </div>
+        <?php endif; ?>
 
-        <form action="#" method="POST" class="login-form" style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
+        <form action="index.php?page=admin_auth" method="POST" class="login-form" style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
             <div class="input-wrapper">
                 <input type="text" name="username" placeholder="username" required class="glass-input shadow-input" autocomplete="off">
             </div>

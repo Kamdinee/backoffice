@@ -31,4 +31,13 @@ class UserModel {
         }
         return false;
     }
+    // Trouver un utilisateur par son pseudo
+    public function findByUsername($username) {
+        $query = "SELECT * FROM " . $this->table_name . " WHERE username = :username LIMIT 1";
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(":username", $username);
+        $stmt->execute();
+
+        return $stmt->fetch(PDO::FETCH_ASSOC);
+    }
 }
