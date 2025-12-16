@@ -40,11 +40,11 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.5);
 }
 
-.big-button:hover {
+/* .big-button:hover {
     transform: scale(1.05);
     box-shadow: 0 0 50px rgba(255, 255, 255, 0.4);
     background: white;
-}
+} */
 
 .bottom-right-link {
     position: absolute;
@@ -59,9 +59,9 @@ body {
     transition: color 0.3s;
 }
 
-.small-link-btn:hover {
+/* .small-link-btn:hover {
     color: white;
-}
+} */
 
 /* --- ADMIN LOGIN --- */
 .login-container {
@@ -161,13 +161,12 @@ body {
     letter-spacing: 1px;
 }
 
-.admin-link-btn:hover {
+/* .admin-link-btn:hover {
     background: rgba(220, 38, 38, 0.25);
     box-shadow: 0 0 15px rgba(220, 38, 38, 0.2);
-    /* Pas de gros mouvement, "sans hover genre" */
     transform: translateY(-1px);
     color: white;
-}
+} */
 
 .glass-submit-btn {
     margin-top: 30px;
@@ -185,11 +184,11 @@ body {
     letter-spacing: 1px;
 }
 
-.glass-submit-btn:hover {
+/* .glass-submit-btn:hover {
     background: rgba(255, 255, 255, 0.2);
     box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
     transform: translateY(-2px);
-}
+} */
 
 /* Colonne Droite : Avatar (Alignés à gauche de leur cellule) */
 .right-avatar {
@@ -213,9 +212,9 @@ body {
     transition: color 0.3s;
 }
 
-.nav-arrow:hover {
+/* .nav-arrow:hover {
     color: white;
-}
+} */
 
 .left-arrow {
     grid-area: prev;
@@ -302,9 +301,9 @@ body {
     transition: transform 0.2s;
 }
 
-.world-item-container:hover {
+/* .world-item-container:hover {
     transform: translateY(-5px);
-}
+} */
 
 .world-card-image {
     width: 170px;
