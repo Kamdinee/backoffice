@@ -8,10 +8,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="glass-container success-container">
-        <h1>Avatar enregistré !</h1>
-        <p>Vos données ont été sauvegardées en base.</p>
-        <a href="index.php" class="submit-btn link-btn">Retour</a>
+    <div class="glass-container success-container" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 30px; padding: 60px;">
+        <h1 style="color: white; font-weight: 300; letter-spacing: 1px;">Avatar saved !</h1>
+        <p style="color: rgba(255,255,255,0.7); font-size: 1.1rem;">Your data has been saved to the database.</p>
+        
+        <a href="index.php" class="glass-submit-btn" style="text-decoration: none; display: inline-block; margin-top: 10px;">
+            Back
+        </a>
     </div>
 </body>
 </html>
