@@ -37,9 +37,9 @@ ON DUPLICATE KEY UPDATE nameAvatar=nameAvatar;
 
 -- Données de test pour les Mondes (5 environnements)
 INSERT INTO `world` (`idWorld`, `nameWorld`, `imgWorld`, `urlWorld`) VALUES
-(1, 'La prairie pluvieuse', 'assets/img/world1.png', 'https://vr.chopin.com/world1'),
-(2, 'Le désert aride', 'assets/img/world2.png', 'https://vr.chopin.com/world2'),
-(3, 'La Laponie enneigée', 'assets/img/world3.png', 'https://vr.chopin.com/world3'),
-(4, 'Le brouillard de la foret', 'assets/img/world4.png', 'https://vr.chopin.com/world4'),
-(5, 'La montagne escarpée', 'assets/img/world5.png', 'https://vr.chopin.com/world5')
+(1, 'La prairie pluvieuse', '', 'https://vr.chopin.com/world1'),
+(2, 'Le désert aride', 'assets\img\world2.png', 'https://vr.chopin.com/world2'),
+(3, 'La Laponie enneigée', 'assets\img\world3.png', 'https://vr.chopin.com/world3'),
+(4, 'Le brouillard de la foret', 'assets\img\world4.png', 'https://vr.chopin.com/world4'),
+(5, 'La montagne escarpée', 'assets\img\world5.png', 'https://vr.chopin.com/world5')
 ON DUPLICATE KEY UPDATE nameWorld=nameWorld;
