@@ -9,9 +9,10 @@
 </head>
 <body>
 
-    <div class="glass-container login-container" style="padding: 60px; text-align: center;">
+    <div class="glass-container login-container" style="padding: 60px; text-align: center; flex-direction: column;">
         <!-- Titre optionnel pour cohérence -->
         <h2 style="color: white; margin-bottom: 30px; font-weight: 300; letter-spacing: 2px;">Admin Access</h2>
+
 
         <form action="#" method="POST" class="login-form" style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
             <div class="input-wrapper">
